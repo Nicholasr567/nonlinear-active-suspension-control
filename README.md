@@ -59,6 +59,12 @@ Designed to drive the system state to a specific sliding surface $\sigma(x)$.
 │   └── NLDC_Report.pdf                           # Full Exam Report
 │   └── NLDC_Presentation.pdf                     # Full Exam Presentation
 ├── Simulation Files/
+│   └── Immagini/
+│   │    └── SFC_Plot_Icon_.png
+│   │    └── SMC_Plot_Icon_.png
+│   │    └── SFCeSFC_.png
+│   │    └── Sospensione.png
+│   │    └── Sospensione_.png 
 │   └── ActiveSuspension_Controller.slx           # Main Simulink Model
 │   └── DNCL_matlab.mlx                           # Main Simulink Model
 ```
@@ -66,7 +72,7 @@ Designed to drive the system state to a specific sliding surface $\sigma(x)$.
 
 To run the simulations and analyze the results, the following software environment is required:
 
--   **MATLAB** (Recommended version: **R2023a** or newer)
+-   **MATLAB** (Recommended version: **R2024b** or newer)
     -   *Required for running Live Scripts (`.mlx`) and analysis scripts.*
 -   **Simulink**
     -   *Required for executing the dynamic models (`.slx`).*
